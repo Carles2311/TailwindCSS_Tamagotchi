@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(20, 20, 20);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+}
+.gameCard{background-color: rgba(0, 0, 0, 0.459);
+    text-align: center;
+    width: 400px;
+    height: 600px;
+    border-radius: 20px;
+    border:2px solid rgb(207, 207, 207);
+}
+.green{ background-color: green;}
+.yelow{background-color: yellow;}
+.red{background-color: red;}
